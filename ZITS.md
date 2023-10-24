@@ -9,7 +9,7 @@ Même le dernier obtient des points (ce qui permet de valoriser sa participation
 Le score d'entrée d'un nouveau joueur est de 1000.
 
 ## Calcul de la cote
-(((<<moyenne ZITS tournoi>>/<<moyenne zits nationale>>)*(2+(nbjoueur/16)))*20)*(12/12+1-<<anciennete_tournoi>>)
+`(((<<moyenne ZITS tournoi>>/<<moyenne zits nationale>>)*(2+(nbjoueur/16)))*20)*(12/12+1-<<anciennete_tournoi>>)`
 Exemple Open du Sud:
 (1*(2+(13/16)))*20 = 56
 ## Calcul des points du joueur
