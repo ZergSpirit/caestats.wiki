@@ -10,11 +10,10 @@ Le score d'entrée d'un nouveau joueur est de 1000.
 
 ## Calcul de la cote
 `(((%moyenne ZITS tournoi%/%%moyenne zits nationale%%)*(2+(nbjoueur/16)))*20)*(12/12+1-%%anciennete_tournoi%%)`
+
 Exemple Open du Sud:
-(1*(2+(13/16)))*20 = 56
+`(1*(2+(13/16)))*20 = 56`
 ## Calcul des points du joueur
-%%Cote tournoi%%*(((nbjoueur+1-classement)/nbjoueur)+(0.5*(1/classement)))
-1 = 84 round(56*1.5)
-2 = 66 round(56*1.17)
-3 = 
+`%%Cote tournoi%%*(((nbjoueur+1-classement)/nbjoueur)+(0.5*(1/classement)))`
+
 
